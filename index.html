@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pig Out: privacy and support</title>
+<style>body{margin:0;background:#fbdc55;color:#26211a;font:18px/1.55 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:36px 20px 60px}h1{font:40px/1.1 Georgia,serif;margin:0 0 8px}h2{font:27px/1.2 Georgia,serif;color:#8a1f2c;margin:34px 0 6px}a{color:#2c3f8f}</style></head>
+<body><main><h1>Pig Out</h1><p>A family cookbook app for iPhone and iPad.</p>
+<h2 id="privacy">Privacy policy</h2>
+<p>Pig Out does not collect, sell or share any information about you. It has no ads, no accounts, no analytics and no tracking.</p>
+<p>The cookbook comes with the app. When the app is open and connected, it checks a private server run by the developer for new recipes. Your device's internet address is used to answer that request and is not saved by us. The connection passes through Tailscale, the network service that links the server to the internet.</p>
+<p>New recipes are saved on your device so the book works without a connection. Deleting the app deletes them. Because we keep no information about you, there is nothing for us to delete and no consent to withdraw.</p>
+<p>If this policy changes, the new version will appear on this page. Last updated December 30, 2026.</p>
+<h2 id="support">Support</h2>
+<p>If new recipes don't appear, check your connection, then close and reopen the app.</p>
+<p>If a recipe looks wrong or the app isn't working, <a id="c" href="https://github.com">send a message on GitHub</a>. Messages there are public, so please leave out private details.</p>
+</main><script>
+// Points at this project's own Issues page once it is hosted at USERNAME.github.io/PROJECT/.
+const u=location.hostname.split('.')[0],p=location.pathname.split('/')[1];if(location.hostname.endsWith('.github.io')&&p)document.getElementById('c').href=`https://github.com/${u}/${p}/issues`;
+</script></body></html>
